@@ -1,0 +1,19 @@
+# Data and secrets
+data/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+vapid*.json
+
+# Private notes and exported backups
+README.private.md
+*.private.md
+streakboard-*.json
+
+# Local files
+node_modules/
+*.log
+.DS_Store
+*:Zone.Identifier

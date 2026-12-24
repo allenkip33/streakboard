@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Streakboard</title>
+<meta name="description" content="Track any goal, keep your streak and get a reminder at the time you choose.">
+<meta name="theme-color" content="#2433c9">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <nav><a class="brand" href="#">Streakboard</a><button id="open-settings" class="ghost">Settings</button></nav>
+  <div id="hero"></div>
+</div></header>
+<main class="wrap" id="main"><noscript>Streakboard needs JavaScript.</noscript></main>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

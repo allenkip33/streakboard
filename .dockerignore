@@ -1,0 +1,11 @@
+data/
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+vapid*.json
+*.private.md
+streakboard-*.json
+*:Zone.Identifier
+.git
