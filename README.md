@@ -4,6 +4,22 @@ Streakboard helps you keep up any goal by doing a little each day. Check in, wat
 
 It runs in the browser on phones and laptops, can be installed like an app, and works offline. There are no accounts.
 
+![The home page on a laptop, with a 41-day streak and four goals due today](docs/screenshots/laptop-home.png)
+
+## Screenshots
+
+**On a phone:** today's goals, adding a goal, and dark mode
+
+<p>
+  <img src="docs/screenshots/phone-home.png" width="31%" alt="Today's goals on a phone, each with a check-in button and this week's chain">
+  <img src="docs/screenshots/phone-form.png" width="31%" alt="Adding a goal, with its schedule, reminder time and what happens if the reminder is missed">
+  <img src="docs/screenshots/phone-dark.png" width="31%" alt="Today's goals in dark mode">
+</p>
+
+**A goal on a laptop:** activity and streak freezes beside the milestones
+
+![A goal's page, with its streak, activity grid and list of tasks](docs/screenshots/laptop-goal.png)
+
 ## What it does
 
 **Goals and check-ins**
@@ -61,3 +77,7 @@ The app has no third-party dependencies, so there are no packages to install.
 | `public/templates.js` | Ready-made plans |
 | `public/sw.js`, `public/queue.js` | Offline copy, notifications and their buttons |
 | `test/` | Automated tests |
+
+## Author
+
+Created by [allenkip33](https://github.com/allenkip33).
